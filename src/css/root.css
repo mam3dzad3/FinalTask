@@ -1,0 +1,14 @@
+@import "./components/fonts.css";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Montserrat";
+}
+
+
+
+
+/* Fontlari nece edim ki hamisina qosulu olsun bir bir yazmiyim? */
